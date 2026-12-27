@@ -7,3 +7,5 @@ And with the born of Elisa, borned also NLP (Natural Language Processing).
 Teacher also explained that Elisa memorized some user phrases or words and replied back like a therapist. So, some users started believing that Elisa was real.
 
 The machine was learning similar to Machine Learning.
+
+After, teacher talked about Perry (a chatbot acting as a psychologist) and other things. 
