@@ -8,4 +8,6 @@ Teacher also explained that Elisa memorized some user phrases or words and repli
 
 The machine was learning similar to Machine Learning.
 
-After, teacher talked about Perry (a chatbot acting as a psychologist) and other things. 
+After, teacher talked about Perry (a chatbot acting as a psychologist) and other things.
+
+Teacher also talked about the automatic calculation by a keyboard of the probability of a new word to make a suggestion.
