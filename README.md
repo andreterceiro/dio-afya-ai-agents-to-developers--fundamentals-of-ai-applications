@@ -11,3 +11,5 @@ The machine was learning similar to Machine Learning.
 After, teacher talked about Perry (a chatbot acting as a psychologist) and other things.
 
 Teacher also talked about the automatic calculation by a keyboard of the probability of a new word to make a suggestion.
+
+[Current class](https://web.dio.me/track/afya-agentes-de-ia-para-desenvolvedores/course/fundamentos-da-ia-moderna-machine-learning-llms-ia-generativa-e-agentes/learning/e49d7e9c-f41e-41f8-a331-95dc653d3acb?autoplay=1)
