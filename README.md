@@ -33,3 +33,8 @@ Teacher evolved his explanation talking about other characteristics an apple can
 ![general explanation with apple harvest example - final result](documentation-images/general-explanation-with-apple-harvest-example--final-result.png)
 
 And teacher finished the video talking about "SLM" (small language models), models that does not have a lot of characteristics (tokens) to define something, but are specialized in something.
+
+
+## Deep learning
+
+Teacher also talked about the concept of "deep learning" when explaining neural networks and a knowlege beyond Elisa knowlegde when talking about direct interpretation of the question received by the model. Teacher, explained that the model can evaluate using neural networks indirect relations, as example characteristics of characteristics of a movie, link characteristics of a city where a movie was recorded.
