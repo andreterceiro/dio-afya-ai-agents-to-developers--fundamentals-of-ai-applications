@@ -54,4 +54,11 @@ Teacher also explained that is common nowdays to have mutimodal networks, that a
 
 ### PLN
 
-Teacher talked about PLN term, that means, in portuguese "e a Processamento de Linguagem Natural" and teacher said that it is "text". 
+Teacher talked about PLN term, that means, in portuguese "e a Processamento de Linguagem Natural" and teacher said that it is "text".
+
+
+### Other concepts
+
+Teacher talked about other concepts, like:
+
+- computer vision;
