@@ -62,3 +62,6 @@ Teacher talked about PLN term, that means, in portuguese "e a Processamento de L
 Teacher talked about other concepts, like:
 
 - computer vision;
+- prompt engineering.
+
+![prompt engineering](documentation-images/prompt-engineering.png)
