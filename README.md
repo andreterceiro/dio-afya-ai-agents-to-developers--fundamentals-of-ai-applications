@@ -14,3 +14,4 @@ Teacher also talked about the automatic calculation by a keyboard of the probabi
 
 Teacher showed an example related to apple harvest. He exaggerated a little (kkk), because to train a model "from zero" is a very crazy thing to do, but he did this to explain some concepts.
 
+![general explanation with apple harvest example](documentation-images/general-explanation-with-apple-harvest-example.png)
