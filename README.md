@@ -65,3 +65,8 @@ Teacher talked about other concepts, like:
 - prompt engineering.
 
 ![prompt engineering](documentation-images/prompt-engineering.png)
+
+
+### Prompt structure example
+
+![prompt structure example](documentation-images/prompt-structure-example.png)
