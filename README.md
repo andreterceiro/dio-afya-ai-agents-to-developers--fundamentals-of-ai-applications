@@ -25,3 +25,5 @@ Teacher said that the model stores some characteristics to make predictions and 
 When talking about artificial intelligence, teacher showed this dictionary definition:
 
 ![dictionary definition of artificial intelligence](documentation-images/dictionary-definition-of-artificial-intelligence.png)
+
+Teacher defined LLM as a model that has a very big amount of parameters (or "tokens") to define something.
