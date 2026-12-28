@@ -69,4 +69,7 @@ Teacher talked about other concepts, like:
 
 ### Prompt structure example
 
+**OBS:** is important to mention
+that teacher said that his scope was "AI to teachers".
+
 ![prompt structure example](documentation-images/prompt-structure-example.png)
