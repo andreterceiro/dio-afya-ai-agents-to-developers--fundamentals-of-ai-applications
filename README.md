@@ -29,3 +29,5 @@ When talking about artificial intelligence, teacher showed this dictionary defin
 Teacher defined LLM as a model that has a very big amount of parameters (or "tokens") to define something.
 
 Teacher evolved his explanation talking about other characteristics an apple can have.
+
+![general explanation with apple harvest example - final result](documentation-images/general-explanation-with-apple-harvest-example--final-result.png)
