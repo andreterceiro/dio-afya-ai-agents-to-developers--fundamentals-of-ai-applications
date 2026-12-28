@@ -16,6 +16,8 @@ Teacher showed an example related to apple harvest. He exaggerated a little (kkk
 
 ![general explanation with apple harvest example](documentation-images/general-explanation-with-apple-harvest-example.png)
 
+Teacher said that the model stores some characteristics to make predictions and he refferred that characteristics as "tokens". I do not know if this use of the term "tokens" is strivtle right (I am not saying that is wrong, I do not know if it is right). But the meaning is "characteristics". 
+
 **Note:** teacher is not a biologist, because of this he used the term "stem" ("caule" in portuguese, but please consider "pediclete" - "pedicleto" in portuguese).
 
 ![pediclete](documentation-images/pediclete.jpeg)
