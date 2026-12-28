@@ -31,3 +31,5 @@ Teacher defined LLM as a model that has a very big amount of parameters (or "tok
 Teacher evolved his explanation talking about other characteristics an apple can have.
 
 ![general explanation with apple harvest example - final result](documentation-images/general-explanation-with-apple-harvest-example--final-result.png)
+
+And teacher finished the video talking about "SLM" (small language models), models that does not have a lot of characteristics (tokens) to define something, but are specialized in something.
