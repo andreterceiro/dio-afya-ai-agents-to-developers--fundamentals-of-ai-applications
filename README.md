@@ -21,3 +21,7 @@ Teacher said that the model stores some characteristics to make predictions and 
 **Note:** teacher is not a biologist, because of this he used the term "stem" ("caule" in portuguese, but please consider "pediclete" - "pedicleto" in portuguese).
 
 ![pediclete](documentation-images/pediclete.jpeg)
+
+When talking about artificial intelligence, teacher showed this dictionary definition:
+
+![dictionary definition of artificial intelligence](documentation-images/dictionary-definition-of-artificial-intelligence.png)
