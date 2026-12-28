@@ -17,3 +17,5 @@ Teacher showed an example related to apple harvest. He exaggerated a little (kkk
 ![general explanation with apple harvest example](documentation-images/general-explanation-with-apple-harvest-example.png)
 
 **Note:** teacher is not a biologist, because of this he used the term "stem" ("caule" in portuguese, but please consider "pediclete" - "pedicleto" in portuguese).
+
+![pediclete](documentation-images/pediclete.jpeg)
