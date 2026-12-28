@@ -11,3 +11,6 @@ The machine was learning similar to Machine Learning.
 After, teacher talked about Perry (a chatbot acting as a psychologist) and other things.
 
 Teacher also talked about the automatic calculation by a keyboard of the probability of a new word to make a suggestion.
+
+Teacher showed an example related to apple harvest. He exaggerated a little (kkk), because to train a model "from zero" is a very crazy thing to do, but he did this to explain some concepts.
+
