@@ -40,3 +40,8 @@ And teacher finished the video talking about "SLM" (small language models), mode
 Teacher also talked about the concept of "deep learning" when explaining neural networks and a knowlege beyond Elisa knowlegde when talking about direct interpretation of the question received by the model. Teacher, explained that the model can evaluate using neural networks indirect relations, as example characteristics of characteristics of a movie, link characteristics of a city where a movie was recorded.
 
 ![deep learning](documentation-images/deep-learning.png)
+
+
+### Multimodal networks
+
+Teacher also explained that is common nowdays to have mutimodal networks, that are networks that are not restrict to one type of media, text in the Elisa example.  
