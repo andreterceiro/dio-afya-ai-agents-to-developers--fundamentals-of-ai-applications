@@ -44,4 +44,8 @@ Teacher also talked about the concept of "deep learning" when explaining neural 
 
 ### Multimodal networks
 
-Teacher also explained that is common nowdays to have mutimodal networks, that are networks that are not restrict to one type of media, text in the Elisa example.  
+Teacher also explained that is common nowdays to have mutimodal networks, that are networks that are not restrict to one type of media, text in the Elisa example.
+
+### Weak and strong AI
+
+![weak and strong AI](documentation-images/weak-and-strong-ai.png)
