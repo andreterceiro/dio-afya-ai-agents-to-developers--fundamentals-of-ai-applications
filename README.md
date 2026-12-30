@@ -90,4 +90,6 @@ Teacher said that at least sometimes is interesting to ask AI to specify the ste
 
 Another thing teacher said that sometimes is interesting to ask AI to make a reflection about an answer it gave to you.
 
-Is also interestint sometimes to ask AI to justify its answers.
+Is also interesting sometimes to ask AI to justify its answers.
+
+Teacher also talked about an use of checklists. And talked that sometimes is interesting to ask AI to mark some parts of the answer, like not trustable fonts of informations used, parts that need more attention or numeric values in the answer.
