@@ -81,4 +81,9 @@ Teacher talked about these strategies to try to avoid "alucinations":
 
 - to verify the source of the informations used by the LLM to generate an answer (links). Ask the LLM to provide the fonts of the information if necessary;
 - ask the LLM to only use some specific sources of information to generate the answer;
-- as the LLM to say "I don't know" if the LLM does not know something;
+- as the LLM to say "I don't know" if the LLM does not know something.
+
+
+### Important tips
+
+Teacher said that at least sometimes is interesting to ask AI to specify the steps to elaborate its answer. For example, "Please, list the steps you are going to take to answer my question".
