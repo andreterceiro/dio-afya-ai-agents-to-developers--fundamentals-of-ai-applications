@@ -88,4 +88,6 @@ Teacher talked about these strategies to try to avoid "alucinations":
 
 Teacher said that at least sometimes is interesting to ask AI to specify the steps to elaborate its answer. For example, "Please, list the steps you are going to take to answer my question".
 
-Another thing teacher said that sometimes is interesting to ask AI to make a reflection about a answer it gave to you.
+Another thing teacher said that sometimes is interesting to ask AI to make a reflection about an answer it gave to you.
+
+Is also interestint sometimes to ask AI to justify its answers.
