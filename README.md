@@ -79,5 +79,5 @@ that teacher said that his scope was "AI to teachers".
 
 Teacher talked about these strategies to try to avoid "alucinations":
 
-- to Verify the source of the informations used by the LLM to generate an answer (links). Ask the LLM to provide the fonts of the information if necessary;
-- 
+- to verify the source of the informations used by the LLM to generate an answer (links). Ask the LLM to provide the fonts of the information if necessary;
+- ask the LLM to only use some specific sources of information to generate the answer;
